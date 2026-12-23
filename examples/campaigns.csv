@@ -1,0 +1,7 @@
+label,url
+Clean,https://example.com/shop?utm_source=newsletter&utm_medium=email&utm_campaign=spring
+Case variance,https://example.com/shop?utm_source=Newsletter&utm_medium=email&utm_campaign=spring
+Missing campaign,https://example.com/shop?utm_source=google&utm_medium=cpc
+Duplicated parameter,https://example.com/shop?utm_source=yandex&utm_medium=cpc&utm_campaign=a&utm_campaign=b
+Template,https://example.com/shop?utm_source=yandex&utm_medium=cpc&utm_campaign={campaign_id}
+Missing after fragment,https://example.com/shop#utm_source=telegram&utm_medium=social&utm_campaign=launch
