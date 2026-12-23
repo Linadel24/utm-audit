@@ -1,5 +1,7 @@
 # UTM Audit
 
+**[Open the live tool](https://linadel24.github.io/utm-audit/)** · No sign-in or installation required.
+
 **Catch campaign tagging mistakes before launch.** A privacy-first, offline bulk URL validator for web analysts, marketing teams and QA.
 
 Unlike a UTM builder that constructs one link at a time, UTM Audit checks an existing spreadsheet or pasted list of campaign URLs, including inconsistencies between rows. It does not open the URLs or send campaign data anywhere.
